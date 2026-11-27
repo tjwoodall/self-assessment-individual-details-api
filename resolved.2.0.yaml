@@ -218,7 +218,7 @@ paths:
                 example-response:
                   description: Example response given any tax year
                   value:
-                    $ref: ./examples/retrieveItsaStatus/def1/response.json
+                    $ref: ./examples/retrieveItsaStatus/response.json
         "400":
           description: Bad request
           headers:
